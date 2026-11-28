@@ -94,6 +94,9 @@
 	"TSJSCD":{
 		"鑒賞" : "graft"
 	},
+	"TWDSQB10":{
+		"異文" : "replace"
+	},
 	"WANGZHU":{
 		"題注":"replace",
 		"原注": "insert",
@@ -124,6 +127,11 @@
 	},
 	"YDCC":{
 		"引典" : "insert"
+	},
+	"YMDDFJ":{
+		"題解" : "insert",
+		"注釋" : "insert",
+		"評論" : "insert"
 	},
 	"ZDZSQTS":{
 		"題解" : "insert",

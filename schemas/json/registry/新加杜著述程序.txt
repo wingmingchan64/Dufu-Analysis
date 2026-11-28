@@ -1,0 +1,11 @@
+H:\github\CanonicalTextTrees\schemas\json\registry\
+registry.json
+
+H:\github\Dufu-Analysis\schemas\json\registry\
+簡稱_著述碼.json
+著述碼_簡稱.json
+書目簡稱.json
+
+H:\github\Dufu-Analysis\schemas\json\metadata\
+processing_order.json
+部分_函式.json

@@ -38,6 +38,7 @@ cache/
 
 logs/
 *.log
+**/backup/
 
 # =========================
 # OS / editor noise
