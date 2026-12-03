@@ -164,5 +164,5 @@ The primary goal is no longer the production of fixed outputs, but the developme
 
 ### Processing pipelines
 
-- <a href="https://github.com/wingmingchan64/Dufu-Analysis/blob/main/docs/workflow/pipeline.md">Processing Pipeline</a>
+- <a href="https://github.com/wingmingchan64/Dufu-Analysis/blob/main/docs/workflow">Processing Pipeline</a>
 - <a href="https://github.com/wingmingchan64/Dufu-Analysis/tree/main/tests/php/bin/pipeline">例子</a>
