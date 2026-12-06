@@ -1,6 +1,10 @@
 <?php
 /*
 php H:\github\Dufu-Analysis\tools\php\bin\生成數據結構.php
+
+The generation can be circular. Some programs requires
+正文樹, which are generated last.
+To be safe, run the program twice.
 */
 ini_set('memory_limit', '2048M');
 
