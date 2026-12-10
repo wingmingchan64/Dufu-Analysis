@@ -120,9 +120,11 @@
 		"校記":"insert"
 	},
 	"XSW":{
+		"題注" : "replace",
 		"題解" : "insert",
 		"注釋" : "insert",
 		"評論" : "insert",
+		"異文":"replace",
 		"校記":"insert"
 	},
 	"YDCC":{
