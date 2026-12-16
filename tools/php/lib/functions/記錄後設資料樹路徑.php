@@ -1,7 +1,7 @@
 <?php
 /*
  * 攤平一後設資料樹，記錄所有路徑。
- * 因此函式爲遞歸函式，$path 必須在外。
+ * 因爲函式爲遞歸函式，$path 必須在外。
  */
 function record_mtree_paths(
 	array $m_tree, string $parent='' ) : void

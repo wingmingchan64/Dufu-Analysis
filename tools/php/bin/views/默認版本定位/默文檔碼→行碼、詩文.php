@@ -14,6 +14,7 @@ $默認詩文檔碼 = 提取數據結構( 默認詩文檔碼 );
 if( !in_array( $默文檔碼, $默認詩文檔碼 ) )
 {
 	echo 無頁碼, NL;
+	return;
 }
 $詩文文檔路徑 = dirname( __DIR__, 6 ) . DIRECTORY_SEPARATOR .
 	默認版本詩文件夾 . $默文檔碼 . '.txt';
