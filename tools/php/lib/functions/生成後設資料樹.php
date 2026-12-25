@@ -67,7 +67,9 @@ function 生成後設資料樹(
 				{
 					$from = $map[ 'from' ];
 					$to = $map[ 'to' ];
+					//echo $from, NL;
 					$範圍 = 提取詩文唯一路徑( $默文碼, $from );
+					//echo $範圍, NL;
 					$m_tree[ $著述碼 ][ $版文檔碼 ][ $部分 ][ $範圍 ]
 						= $to;
 				}

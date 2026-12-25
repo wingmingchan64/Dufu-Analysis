@@ -98,10 +98,10 @@
 		"異文" : "replace"
 	},
 	"WANGZHU":{
+		"異體字":"replace",
 		"題注":"replace",
 		"原注": "insert",
 		"異文":"replace",
-		"異體字":"replace",
 		"注釋" : "insert",
 		"夾注" : "insert",
 		"附錄":"graft"

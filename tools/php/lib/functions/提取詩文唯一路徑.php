@@ -18,6 +18,12 @@ function 提取詩文唯一路徑(
 	{
 		throw new DocumentIDNotFoundException( "文檔碼「${默文檔碼}」不存在。" );
 	}
+	
+	// return the path
+	if( strpos( $詩文, ',' ) !== false )
+	{
+		return $詩文;
+	}
 
 	$詩文 = 修復文字( $詩文 );
 	$字數 = mb_strlen( $詩文 );
