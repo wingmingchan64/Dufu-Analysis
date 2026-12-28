@@ -99,6 +99,7 @@
 	},
 	"WANGZHU":{
 		"異體字":"replace",
+		"序言":"replace",
 		"題注":"replace",
 		"原注": "insert",
 		"異文":"replace",
