@@ -161,6 +161,8 @@ const 默認詩碼_首句 = MAPPING_DIR . '默認詩碼_首句';
 const 首句_默認詩碼 = MAPPING_DIR . '首句_默認詩碼';
 // metadata
 const 版文檔碼_後設標記紀錄 = METADATA_DIR . '版文檔碼_後設標記紀錄';
+const PROCESSING_ORDER = METADATA_DIR . 'processing_order';
+const 部分_函式 = METADATA_DIR . '部分_函式';
 // registry
 const 書目簡稱 = REGISTRY_DIR . '書目簡稱';
 const 簡稱_著述碼 = REGISTRY_DIR . '簡稱_著述碼';

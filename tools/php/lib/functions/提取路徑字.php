@@ -9,6 +9,7 @@ function 提取路徑字(
 	array $陣列, array $路徑, int $開始=0, bool $debug=false ) : string
 {
 	$pointer = $陣列;
+	$路徑str = implode( ',', $路徑 );
 	
 	if( $開始 == sizeof( $路徑 ) - 1 )
 	{
@@ -20,7 +21,7 @@ function 提取路徑字(
 		else
 		{
 			throw new InvalidPathException(
-				"路徑不存在。"
+				"路徑「${路徑str}」不存在。"
 			);
 		}
 	}
@@ -28,14 +29,14 @@ function 提取路徑字(
 	{
 		if( array_key_exists( 
 			$路徑[ $開始 ], $pointer ) )
-		{	
+		{				
 			return 提取路徑字(
 				$pointer[ $路徑[ $開始 ] ], $路徑, $開始+1, $debug );
 		}
 		else
 		{
 			throw new InvalidPathException(
-				"路徑不存在。"
+				"路徑「${路徑str}」不存在。"
 			);
 		}
 	}
